@@ -12,7 +12,7 @@ Description: "Avlysningskoder i primærhelsetjenesten"
 * ^jurisdiction = urn:iso:std:iso:3166#NO "Norway"
 * ^caseSensitive = true
 * ^content = #complete
-* ^count = 3
 * #AAT "Avlyst av tjeneste"
 * #AAI "Avlyst av innbygger"
 * #APVAI "Avlyst på vegne av innbygger"
+* #UER "Utgår etter ruteplanlegging"

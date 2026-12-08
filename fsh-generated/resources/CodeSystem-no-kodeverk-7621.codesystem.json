@@ -19,6 +19,10 @@
     {
       "code": "APVAI",
       "display": "Avlyst på vegne av innbygger"
+    },
+    {
+      "code": "UER",
+      "display": "Utgår etter ruteplanlegging"
     }
   ],
   "identifier": [
@@ -42,5 +46,5 @@
     }
   ],
   "caseSensitive": true,
-  "count": 3
+  "count": 4
 }
