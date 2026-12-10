@@ -163,7 +163,7 @@
             "key": "hn-app-community-cancelation-reason",
             "severity": "error",
             "human": "Cancelled appointments that are not service category 27 or 30 shall use a cancellation reason from code system 7621.",
-            "expression": "\n(status = 'cancelled'\n and extension('http://hl7.no/fhir/StructureDefinition/no-basis-partof').empty()\n and serviceCategory.coding.where(code = '27' or code = '30').empty())\nimplies\ncancelationReason.coding.where(\n  system = 'urn:oid:2.16.578.1.12.4.1.1.7621'\n).exists()\n",
+            "expression": "\n((status = 'cancelled'\n and extension('http://hl7.no/fhir/StructureDefinition/no-basis-partof').empty()\n and serviceCategory.coding.where(code = '27' or code = '30').empty())\nimplies\ncancelationReason.coding.where(\n  system = 'urn:oid:2.16.578.1.12.4.1.1.7621'\n).exists())\nand\n(\n  cancelationReason.coding.where(\n    system = 'urn:oid:2.16.578.1.12.4.1.1.7621'\n    and code = 'UER'\n  ).empty()\n  or\n  serviceCategory.coding.where(code = '7').exists()\n)\n",
             "source": "http://helsenorge.no/fhir/StructureDefinition/hn-basis-appointment"
           },
           {
