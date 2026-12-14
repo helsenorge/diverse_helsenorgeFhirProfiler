@@ -1,10 +1,11 @@
 {
   "resourceType": "CodeSystem",
-  "status": "draft",
+  "status": "active",
   "content": "complete",
   "name": "NoKodeverk9603",
-  "id": "no-kodeverk-9603",
+  "id": "no-kodeverk-9603.codesystem",
   "title": "Helsenorge tilgangsbegrensning metatag code system",
+  "description": "Kodeverk 9603 for tilgangsbegrensning av informasjonselementer mellom foreldre og ungdom. Brukes i meta.security på Appointment.",
   "url": "urn:oid:2.16.578.1.12.4.1.1.9603",
   "concept": [
     {
@@ -23,11 +24,23 @@
       "definition": "Nektet, ungdom. (Kan kun ses av foreldre (ungdommen vil ikke kunne se dette informasjonselementet))"
     }
   ],
-  "version": "1.0.0",
   "identifier": [
     {
       "system": "urn:ietf:rfc:3986",
       "value": "urn:oid:2.16.578.1.12.4.1.1.9603"
+    }
+  ],
+  "version": "1.0.1",
+  "experimental": false,
+  "jurisdiction": [
+    {
+      "coding": [
+        {
+          "code": "NO",
+          "system": "urn:iso:std:iso:3166",
+          "display": "Norway"
+        }
+      ]
     }
   ],
   "caseSensitive": true,
