@@ -507,9 +507,10 @@
       },
       {
         "reference": {
-          "reference": "CodeSystem/no-kodeverk-9603"
+          "reference": "CodeSystem/no-kodeverk-9603.codesystem"
         },
         "name": "Helsenorge tilgangsbegrensning metatag code system",
+        "description": "Kodeverk 9603 for tilgangsbegrensning av informasjonselementer mellom foreldre og ungdom. Brukes i meta.security på Appointment.",
         "exampleBoolean": false
       },
       {

@@ -21,7 +21,6 @@ HnBasisSchedule                                             Profile     profiles
 HnBasisServiceRequest                                       Profile     profiles\HnBasisServiceRequest.fsh
 HnBasisSlot                                                 Profile     profiles\HnBasisSlot.fsh
 HnBasisVirtualServiceType                                   ValueSet    valuesets\HnBasisVirtualServiceType.fsh
-HnBetingetTilgangsbegrensningCS                             CodeSystem  codesystems\HnBetingetTilgangsbegrensningCS.fsh
 HnBetingetTilgangsbegrensningVS                             ValueSet    valuesets\HnBetingetTilgangsbegrensningVS.fsh
 HnCancelationReasonVS                                       ValueSet    valuesets\HnCancelationReasonVS.fsh
 HnExtensionFreeSlotPlanningHorizon                          Extension   extensions\HnExtensionFreeSlotPlanningHorizon.fsh
